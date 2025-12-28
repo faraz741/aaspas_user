@@ -1,0 +1,13 @@
+.detailsImg{
+    height: 250px;
+    width: 360px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+
+  .ct_logo_page img {
+    width: 184px;
+    height: 20px;
+    object-fit: contain;
+  }

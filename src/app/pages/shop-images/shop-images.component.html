@@ -1,0 +1,35 @@
+<div class="image-modal">
+    <!-- Back Button -->
+    <div class="d-flex align-items-center px-3 pt-4">
+        <button type="button" class="btn btn-outline-light position-absolute border-0" aria-label="Close"  (click)="this.locationService.navigateBack()">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <h4 class="ct_fs_26 ct_fw_600 text-white mb-0 mx-auto">Photos</h4>
+    </div>
+
+    <!-- Swiper Slider -->
+    <div class="modal-body d-flex flex-column align-items-center bg-black mt-5">
+        <swiper #swiper [slidesPerView]="1" [initialSlide]="shopData()?.currentSlide" (swiper)="onSwiper($event)" [pagination]="{ clickable: true }"
+            class="swiper-container ct_custom_slider ct_slider_full_img">
+            <ng-template *ngFor="let item of shopData()?.shopImages; let index = index" swiperSlide>
+                <img [src]="item" alt="Shop Image" class="img-fluid d-block mx-auto">
+            </ng-template>
+        </swiper>
+
+        <!-- Shop Info -->
+        <div class="mt-5 text-center">
+            <h3 class="text-white ct_fw_700 ct_fs_22">{{ shopData()!.shopName }}</h3>
+            <p class="mb-0 ct_fs_14 ct_fw_500 text-white">{{ shopData()!.address }}</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="d-flex justify-content-center gap-3 mt-3">
+            <button type="button" class="btn btn-primary me-2" (click)="makeCall(shopData()!.phoneNo)">
+                <i class="fa-solid fa-phone"></i> Call
+            </button>
+            <button type="button" class="btn btn-success" (click)="redirectToMap(shopData()!.coordinate)">
+                <i class="fa-solid fa-map-marker-alt"></i> Get Directions
+            </button>
+        </div>
+    </div>
+</div>

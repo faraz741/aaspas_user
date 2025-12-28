@@ -1,0 +1,321 @@
+.permission-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.permission-modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.permission-modal h3 {
+  margin-bottom: 10px;
+}
+
+.permission-modal p {
+  margin-bottom: 20px;
+}
+
+.permission-modal button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+/* General Card */
+.ct_card_main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  text-decoration: none;
+  /* border: 1px solid #ddd; */
+  padding: 8px;
+  border-radius: 8px;
+  max-width: 400px;
+  /* box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1); */
+}
+
+/* Left section with image and rating overlay */
+.ct_card_left_cnt {
+  display: grid;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 60%;
+  grid-template-columns: 76px auto;
+}
+
+
+.image-container {
+  position: relative;
+}
+
+.ct_img_76_78 {
+  width: 76px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Style the rating overlay (star at the bottom-right of the image) */
+.rating-overlay {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: #732FCB;
+  color: white;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 6px 0px 6px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+  display: none;
+}
+
+.star {
+  margin-right: 2px;
+}
+
+/* Right content with distance & map */
+.ct_card_right_cnt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.ct_purple_text {
+  color: var(--purple);
+}
+
+
+.ct_badge_verified {
+  background-color: #6a0dad;
+  color: #fff;
+
+  font-size: 14px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ct_share_icon {
+  font-size: 14px;
+  color: #6a0dad;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ct_box_25 img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.ct_badge_open {
+  background-color: #28a745;
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+
+.ct_call_btn {
+  display: inline-block;
+  background-color: #6a0dad;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.ct_call_btn i {
+  margin-right: 5px;
+}
+
+
+.ct_days_of_week {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Individual Day Box */
+.ct_day_box {
+  width: 30px;
+  height: 30px;
+  background-color: #f3f3f3;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 5px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+/* Active Day Styling */
+.ct_day_active {
+  background-color: #6a0dad;
+  color: #fff;
+  border-radius: 5px;
+  padding: 4px 6px;
+  display: inline-block;
+  font-weight: 700;
+}
+
+.daysOping {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+}
+
+.day {
+  display: flex;
+  width: 24px;
+  height: 20px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+  background: #ECDDFF;
+  margin-right: 8px
+}
+
+.grey {
+  background: #AAAAAA;
+
+}
+
+.small-placeholder {
+  width: 82px;
+  height: 82px;
+  border-radius: 16px;
+  background-color: #e9ecef;
+}
+
+.placeholder-glow .placeholder {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+}
+
+/* image placegolder srts  */
+
+
+
+/* When fully loaded */
+.image.loaded {
+  opacity: 1;
+}
+
+/* Placeholder styles remain as is */
+.load-wraper_small,
+.load-wraper_big {
+  position: absolute;
+  background-color: rgb(211, 211, 211);
+  overflow: hidden;
+  z-index: 44;
+  border-radius: 5px;
+}
+
+.load-wraper_small {
+  height: 82px;
+  width: 82px;
+}
+
+.load-wraper_big {
+  height: 174px;
+  width: 174px;
+}
+
+.activity {
+  position: absolute;
+  left: -45%;
+  height: 100%;
+  width: 45%;
+  background-image: linear-gradient(to left, rgba(251, 251, 251, 0.05), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.6), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.05));
+  animation: loading 1s infinite;
+  z-index: 45;
+}
+
+@keyframes loading {
+  0% {
+    left: -45%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+/* ends */
+
+
+
+.modal-content {
+  background-color: black;
+  border: none;
+  color: white;
+}
+
+.swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+
+
+
+
+.detailsImg{
+  height: 250px;
+  width: 360px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+
+
+
+.ct_logo_page img {
+  width: 184px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.item {
+  width: auto;
+  height: auto;
+  margin: 10px auto;
+  border: 1px solid #eaeaea;
+  padding: 10px;
+}

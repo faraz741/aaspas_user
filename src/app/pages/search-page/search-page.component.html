@@ -1,0 +1,350 @@
+<div *ngIf="!location && errorMessage !loading" class="permission-overlay">
+    <div class="permission-modal">
+        <h3>Location Access Required</h3>
+        <p>{{ errorMessage }}</p>
+        <button (click)="requestLocation()">Retry</button>
+    </div>
+</div>
+
+@if(loading){
+<div class="loader-overlay">
+    <div class="custom-loader"></div>
+
+</div>
+<section class="ct_mobile_width h-100">
+    <div class="ct_pt_46">
+        <div class="ct_head justify-content-between">
+            <div class="ct_logo_page">
+                <img src="assets/img/AasPas.svg" alt="">
+            </div>
+            <div class="d-flex align-items-center gap-2">
+
+                <a href="#" data-bs-toggle="modal" data-bs-target="#ct_setting">
+                    <img src="assets/img/setting.svg" alt="">
+                </a>
+            </div>
+        </div>
+        <div class="mt-2">
+
+            <div class="ct_search_bar mt-3" routerLink="/search">
+                <input type="text" placeholder="Search for Mobile shop, burger, bag etc">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="mt-3">
+                <h4 class="ct_fs_16 ct_fw_600 mb-0">Near by Shops</h4>
+                <a class="ct_card_main mt-2 text-dark">
+                    <!-- Shop image with rating overlay -->
+                    <div class="ct_card_left_cnt">
+                        <div class="image-container">
+                            
+                            <img style="object-fit: cover;" [src]="'assets/img/shopPlaceholder.svg'" alt=""
+                                class="ct_img_76_78">
+
+                            <!-- Rating overlay at the bottom-right of the image -->
+                            <div class="rating-overlay">
+                                <span class="rating-value">{{'4.0' }}</span>
+                                <span class="star">&nbsp; ⭐</span>
+                            </div>
+                        </div>
+
+                        <!-- Shop name and address -->
+                        <div>
+                            <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text no-select"> Alex Kirana </h6>
+                            <p class="ct_fs_12 ct_fw_500 mb-0 no-select ct_overflow_text" style="height: 51px;
+            white-space: normal;">102,Radision Blue , Near Vijaty nagar ,Indore, Jhajrana</p>
+                        </div>
+                    </div>
+
+                    <!-- Right section with distance & map redirection -->
+                    <div class="ct_card_right_cnt">
+                        <p class="mb-0 ct_purple_text ct_fw_500 ct_fs_12">1.3 KM</p>
+                        <div class="ct_box_25 mt-2">
+                            <img src="assets/img/right_direction.svg" alt="">
+                        </div>
+                    </div>
+                </a>
+                <a class="ct_card_main mt-2 text-dark">
+                    <!-- Shop image with rating overlay -->
+                    <div class="ct_card_left_cnt">
+                        <div class="image-container">
+                            <img style="object-fit: fill;" [src]="'assets/img/shopPlaceholder.svg'" alt=""
+                                class="ct_img_76_78">
+
+                            <!-- Rating overlay at the bottom-right of the image -->
+                            <div class="rating-overlay">
+                                <span class="rating-value">{{'4.0' }}</span>
+                                <span class="star">&nbsp; ⭐</span>
+                            </div>
+                        </div>
+
+                        <!-- Shop name and address -->
+                        <div>
+                            <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text no-select"> Alex Kirana </h6>
+                            <p class="ct_fs_12 ct_fw_500 mb-0 no-select ct_overflow_text" style="height: 51px;
+            white-space: normal;">102,Radision Blue , Near Vijaty nagar ,Indore, Jhajrana</p>
+                        </div>
+                    </div>
+
+                    <!-- Right section with distance & map redirection -->
+                    <div class="ct_card_right_cnt">
+                        <p class="mb-0 ct_purple_text ct_fw_500 ct_fs_12">1.3 KM</p>
+                        <div class="ct_box_25 mt-2">
+                            <img src="assets/img/right_direction.svg" alt="">
+                        </div>
+                    </div>
+                </a>
+                <a class="ct_card_main mt-2 text-dark">
+                    <!-- Shop image with rating overlay -->
+                    <div class="ct_card_left_cnt">
+                        <div class="image-container">
+                            <img style="object-fit: fill;" [src]="'assets/img/shopPlaceholder.svg'" alt=""
+                                class="ct_img_76_78">
+
+                            <!-- Rating overlay at the bottom-right of the image -->
+                            <div class="rating-overlay">
+                                <span class="rating-value">{{'4.0' }}</span>
+                                <span class="star">&nbsp; ⭐</span>
+                            </div>
+                        </div>
+
+                        <!-- Shop name and address -->
+                        <div>
+                            <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text no-select"> Alex Kirana </h6>
+                            <p class="ct_fs_12 ct_fw_500 mb-0 no-select ct_overflow_text" style="height: 51px;
+            white-space: normal;">102,Radision Blue , Near Vijaty nagar ,Indore, Jhajrana</p>
+                        </div>
+                    </div>
+
+                    <!-- Right section with distance & map redirection -->
+                    <div class="ct_card_right_cnt">
+                        <p class="mb-0 ct_purple_text ct_fw_500 ct_fs_12">1.3 KM</p>
+                        <div class="ct_box_25 mt-2">
+                            <img src="assets/img/right_direction.svg" alt="">
+                        </div>
+                    </div>
+                </a>
+                <a class="ct_card_main mt-2 text-dark">
+                    <!-- Shop image with rating overlay -->
+                    <div class="ct_card_left_cnt">
+                        <div class="image-container">
+                            <img style="object-fit: fill;" [src]="'assets/img/shopPlaceholder.svg'" alt=""
+                                class="ct_img_76_78">
+
+                            <!-- Rating overlay at the bottom-right of the image -->
+                            <div class="rating-overlay">
+                                <span class="rating-value">{{'4.0' }}</span>
+                                <span class="star">&nbsp; ⭐</span>
+                            </div>
+                        </div>
+
+                        <!-- Shop name and address -->
+                        <div>
+                            <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text no-select"> Alex Kirana </h6>
+                            <p class="ct_fs_12 ct_fw_500 mb-0 no-select ct_overflow_text" style="height: 51px;
+            white-space: normal;">102,Radision Blue , Near Vijaty nagar ,Indore, Jhajrana</p>
+                        </div>
+                    </div>
+
+                    <!-- Right section with distance & map redirection -->
+                    <div class="ct_card_right_cnt">
+                        <p class="mb-0 ct_purple_text ct_fw_500 ct_fs_12">1.3 KM</p>
+                        <div class="ct_box_25 mt-2">
+                            <img src="assets/img/right_direction.svg" alt="">
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+
+</section>
+}@else {
+<section *ngIf="location" class="ct_mobile_width h-100">
+
+    <div class="ct_pt_46    ">
+        <div class="ct_head">
+            <a class="ct_back_btn" routerLink="/"><i class="fa-solid fa-chevron-left"></i></a>
+            <h4 class="ct_fs_24 mb-0 mx-auto ct_fw_600 text-capitalize">{{categoryType ? categoryType : 'Search'}}</h4>
+        </div>
+
+        <div class="mt-3">
+            <div class="ct_search_bar">
+                <input type="text" class="custom-search-button" [placeholder]="placeholder" [(ngModel)]="searchKeyword" #searchInput
+                    (keyup)="searchItems($event)">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            @if (catrgoryCard) {
+      
+            <div class="ct_grid_4 mt-3" *ngIf="categories$ | async as categories">
+                <label class="ct_category_box_img" *ngFor="let items of categories.items">
+                  
+                        <div class="position-relative" id="ct_select_1" 
+                             (click)="itemsClick('2', items._id, items.category_name , items.type , items.category_image)">
+                            <div *ngIf="!loadedCategories[items._id]" class="load-wraper_category">
+                                <span class="activity"></span>
+                            </div>
+                            <img class="ct_category_box" [attr.loading]="'lazy'" [src]="items.category_image"
+                                 [srcset]="items.category_image + ' 480w, ' + items.category_image + ' 1024w, ' + items.category_image + ' 1920w'"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                 [alt]="items.category_name + ' - Explore shops and products'"
+                                 (load)="onCategoryImageLoad(items._id)"
+                                 [class.loaded]="loadedCategories[items._id]" 
+                                 class="image">
+                        </div>
+                        <h5 class="mb-0 ct_fs_13 ct_fw_500 text-center mt-2">
+                            <span *ngIf="!loadedCategories[items._id]" class="placeholder-text"></span>
+                            <span *ngIf="loadedCategories[items._id]" class="text-capitalize">{{ items.category_name }}</span>
+                        </h5>
+                    
+                </label>
+            </div>
+
+            }
+            @if(this.searchKeyword){
+                <h1 class="ct_fs_16 ct_fw_600 mb-0 mt-3">Browse Categories and Items</h1>
+            }
+            <ng-container *ngIf="itemsData.length > 0">
+                <div class="ct_grid_3 mt-3">
+                    @for (items of itemsData; track $index) {
+                        <div class="ct_search_item_grey" (click)="itemsClick('1',items._id , items.item_name , items.category_type , null)">
+                            <p class="mb-0 ct_fs_13 ct_fw_600" >
+                                {{items.item_name}}</p>
+                        </div>
+
+                    }
+                </div>
+
+            </ng-container>
+            <ng-container *ngIf="categoryData.length > 0">
+                <!-- <div class="mt-3 d-flex g-5 align-items-center flex-wrap justify-content-between" -->
+                <div class="mt-3 ct_grid_2"
+>
+                    @for (items of categoryData; track $index) {
+                        <div class="ct_suggestion_box mb-2" (click)="itemsClick('2',items._id , items.category_name , items.type , items.category_image)">
+                            <img  [attr.loading]="'lazy'" [src]="items.category_image"
+                                loading="lazy" alt="">
+                            <p class="mb-0 ct_fw_500 ct_fs_13 text-capitalize" >
+                                {{items.category_name}} </p>
+                        </div>
+
+                    }
+
+                </div>
+
+            </ng-container>
+            @if(itemName){
+            <div class="chip-style mt-2">
+                <p class="mb-0 chip-text text-capitalize">{{itemName}}</p>
+                <span class="chip-close-icon" (click)="clearQueryParams()">&times;</span> <!-- Optional close icon -->
+            </div>
+
+            }
+            @if(categoryName){
+
+            <div class="ct_suggestion_box mt-2">
+                <img [attr.loading]="'lazy'" [src]="categoryImage"loading="lazy" alt="">
+                <p class="mb-0 ct_fw_500 ct_fs_14 text-capitalize">{{ categoryName }} </p>
+                <span class="chip-close-icon" (click)="clearQueryParams()">&times;</span>
+            </div>
+
+            }
+            <ng-container *ngIf="shopsData.length > 0">
+
+                <div class="mt-4">
+                    <h1 *ngIf="categoryName" class="ct_fs_16 ct_fw_600 mb-0"> {{categoryName}} Shops Near Me</h1>
+                    <h1 *ngIf="itemName" class="ct_fs_16 ct_fw_600 mb-0"> {{itemName}} Shops Near Me</h1>
+                    <h1 *ngIf="!categoryName && !itemName" class="ct_fs_16 ct_fw_600 mb-0"> Suggested shops nearby you</h1>
+                    <a class="ct_card_main mt-4 text-dark" *ngFor="let items of shopsData">
+                        <!-- Shop image with rating overlay -->
+                        <div class="ct_card_left_cnt" (click)="shopClick(items)">
+                            <div class="image-container">
+                                <div *ngIf="!loadedShops[items._id]" class="load-wraper_shop">
+                                    <span class="activity"></span>
+                                </div>
+                                <img style="object-fit: cover;"
+                                    [src]=" items.bigImageUrl ? items.bigImageUrl : 'assets/img/shopPlaceholder.svg'"
+                                    alt="" class="ct_img_76_78" [class.loaded]="loadedShops[items._id]"
+                                    (load)="onShopImageLoad(items._id)">
+
+                                <!-- Rating overlay at the bottom-right of the image -->
+                                <div *ngIf="loadedShops[items._id]" class="rating-overlay">
+                                    <span class="rating-value">{{ (items.rating | number:'1.1-1') || '4.0' }}</span>
+                                    <span class="star">&nbsp; ⭐</span>
+                                </div>
+                            </div>
+
+                            <!-- Shop name and address -->
+                            <div>
+                                <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text no-select text-capitalize">{{ items.shopName }}</h6>
+                                <p class="ct_fs_12 ct_fw_500 mb-0 no-select ct_overflow_text" style="height: 51px;
+            white-space: normal;">{{ items.address }}</p>
+                            </div>
+                        </div>
+
+                        <!-- Right section with distance & map redirection -->
+                        <div class="ct_card_right_cnt">
+                            <p class="mb-0 ct_purple_text ct_fw_500 ct_fs_12">{{ items.distanceKm | number:'1.2-2' }} KM
+                            </p>
+                            <div class="ct_box_25 mt-2">
+                                <img src="assets/img/right_direction.svg" alt=""
+                                    (click)="redirectToMap(items.location.coordinates)">
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </ng-container>
+                @if(karigarList.length >0){
+                <div class="mt-4">
+                    <h4 class="ct_fs_16 ct_fw_600 mb-0">Showing {{categoryName}} Nearby You</h4>
+                    @for (item of karigarList; track $index) {
+    
+                    <div class="ct_card_main mt-4">
+                        <div class="ct_card_left_cnt ">
+                            <!-- <img src="assets/img/kirana1.png" alt="" class="ct_img_76_78">
+                        <div>
+                            <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text">Muskan Kirana Store</h6>
+                            <p class="ct_fs_12 ct_fw_500 mb-0">26, Anar Bagh Colony, Shahjahan <br> Colony, Indore, Madhya Pradesh <br> 452016</p>
+                        </div> -->
+                            <div class="image-container position-relative" (click)="shopClick(item)">
+                                <img style="object-fit: fill;"
+                                    [src]=" item.image ? item.image : 'assets/img/karigarPlaceholder.png'" alt=""
+                                    class="ct_img_76_78 h-auto">
+    
+                                <!-- Rating overlay at the bottom-right of the image -->
+    
+                            </div>
+                            <div>
+                                <h6 class="ct_fw_600 ct_fs_16 mb-2 ct_overflow_text" (click)="shopClick(item)">{{item.karigar_name}}</h6>
+                                <div class="d-flex align-items-center gap-2 mt-3">
+                                    <span class="ct_badge_karigar">{{item.categoryName}}</span>
+                                    <span class="ct_badge_karigar">
+                                        {{item.area}}
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ct_card_right_cnt">
+                            <p class="mb-0  ct_fw_500 ct_fs_12"> &#8377;{{item.charges}} /-</p>
+    
+                            <a href="#" class="ct_fill_btn mt-1"><i class="fa-solid fa-phone me-2"></i> Call</a>
+    
+                        </div>
+                    </div>
+    
+                    }
+    
+                </div>
+                }
+
+            
+
+        </div>
+
+
+    </div>
+</section>
+
+}

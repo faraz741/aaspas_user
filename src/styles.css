@@ -1,0 +1,302 @@
+/* You can add global styles to this file, and also import other style files */
+/* Prevent selection globally */
+
+@import 'swiper/swiper-bundle.css';
+@import 'swiper/css/free-mode';
+
+
+body {
+  user-select: none;
+}
+
+/* Or prevent selection on specific elements */
+.no-select {
+  user-select: none;
+  /* Standard */
+  -webkit-user-select: none;
+  /* Safari */
+  -ms-user-select: none;
+  /* IE */
+}
+
+html,
+body {
+  height: auto;
+  /* Ensure height is not constrained */
+  min-height: 100%;
+}
+
+/* Loader container */
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.7);
+  /* Semi-transparent white background */
+  backdrop-filter: blur(5px);
+  /* Apply blur effect to background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  /* High z-index to ensure it stays above all content */
+}
+
+/* Custom loader */
+.custom-loader {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background:
+    radial-gradient(farthest-side, #766DF4 94%, #0000) top/8px 8px no-repeat,
+    conic-gradient(#0000 30%, #766DF4);
+  -webkit-mask: radial-gradient(farthest-side, #0000 calc(100% - 8px), #000 0);
+  animation: s3 1s infinite linear;
+}
+
+.ct_custom_slider .swiper-wrapper {
+  display: flex;
+  align-items: center;
+  height: 50vh;
+}
+
+.ct_custom_slider .swiper-wrapper img {
+  max-height: unset;
+  object-fit: cover;
+  height: 52vh !important;
+  border-radius: 10px;
+}
+.ct_slider_full_img .swiper-slide {
+  width: 100% !important;
+}
+
+.ct_thumbnail_video .swiper-slide {
+  height: 183px !important;
+  width: 100px !important;
+  margin-right: 10px !important;
+
+}
+.category_w .swiper-slide {
+
+  width: 82px !important;
+  margin-right: 10px !important;
+
+}
+
+.swiper-button-prev:after,
+.swiper-rtl .swiper-button-next:after,
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  display: none;
+}
+
+@keyframes s3 {
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+
+
+.ct_slider_full_img .swiper-slide {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.ct_slider_full_img {
+  height: auto !important;
+}
+
+.ct_slider_full_img.ct_custom_slider .swiper-wrapper img {
+  height: 100% !important;
+}
+
+
+.modal {
+  display: none; /* Default hidden */
+}
+
+.modal.d-block {
+  display: block; /* Show modal */
+}
+
+.modal.fade {
+  opacity: 0; /* Fade out effect */
+}
+
+.modal.show {
+  opacity: 1; /* Fade in effect */
+  transition: opacity 0.3s ease-in-out;
+}
+
+
+.permission-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.permission-modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.permission-modal h3 {
+  margin-bottom: 10px;
+}
+
+.permission-modal p {
+  margin-bottom: 20px;
+}
+
+.permission-modal button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+.ct_img_76_78 {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Left section with image and rating overlay */
+.ct_card_left_cnt {
+  display: grid;
+  align-items: flex-start;
+  gap: 8px;
+  grid-template-columns: 85px auto;
+  max-width: 60%;
+}
+
+.ct_whats_badge {
+  background-color: #0B8F00;
+  padding: 4px 10px;
+  border-radius: 4px;
+color: white;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+/* General Card */
+.ct_card_main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  text-decoration: none;
+  /* border: 1px solid #ddd; */
+  /* padding: 8px; */
+  border-radius: 8px;
+  max-width: 400px;
+  /* box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1); */
+}
+
+
+.ct_search_bar2 {
+  position: relative;
+}
+
+.ct_search_bar2 input {
+  background-color: #fff!important;
+  height: 46px!important;
+  border: 1px solid black!important;
+  outline: none!important;
+  padding: 9px 10px!important;
+  border-radius: 10px!important;
+  width: 100%;
+  font-weight: 500;
+  text-indent: 30px!important;
+  font-size: 15px!important;
+  text-align: left;
+}
+
+.ct_search_bar2 i {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+}
+
+/* Right content with distance & map */
+.ct_card_right_cnt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+/* Placeholder for Shop Image */
+.load-wraper_shop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 85px;
+  width: 85px;
+  background-color: rgb(211, 211, 211);
+  z-index: 44;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Default state (hidden and styled for transition) */
+.image {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+
+/* Style the rating overlay (star at the bottom-right of the image) */
+.rating-overlay {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: #732FCB;
+  color: white;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 6px 0px 6px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+  display: none;
+}
+
+.custom-search-button {
+  color: grey; /* Change this to your desired text color */
+  font-size: 17px; /* Optional: Adjust font size */
+  background-color: white; /* Optional: Set the background */
+  border: 1px solid #adb5bd; /* Optional: Add a border */
+  padding: 10px 20px; /* Optional: Add padding */
+  border-radius: 10px; /* Optional: Add rounded corners */
+  cursor: pointer; /* Change cursor to pointer for better UX */
+  text-align: left;
+}
+
+.star {
+  margin-right: 2px;
+}
+
+
+
+.ct_purple_text {
+  color: var(--purple);
+}

@@ -1,0 +1,232 @@
+.ct_card_left_cnt {
+    display: grid;
+    align-items: flex-start;
+    gap: 8px;
+    max-width: 60%;
+    grid-template-columns: 95px auto;
+  }
+
+  .ct_img_76_78 {
+    width: 90px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .permission-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .permission-modal {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .permission-modal h3 {
+    margin-bottom: 10px;
+  }
+  
+  .permission-modal p {
+    margin-bottom: 20px;
+  }
+  
+  .permission-modal button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  
+  
+  
+  
+  
+  /* General Card */
+  .ct_card_main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    text-decoration: none;
+    /* border: 1px solid #ddd; */
+    /* padding: 8px; */
+    border-radius: 8px;
+    max-width: 400px;
+    /* box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1); */
+  }
+  
+
+  
+  .image-container {
+    position: relative;
+  }
+  
+
+  /* Style the rating overlay (star at the bottom-right of the image) */
+  .rating-overlay {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    background: #732FCB;
+    color: white;
+    font-size: 10px;
+    padding: 2px 4px;
+    border-radius: 6px 0px 6px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+    display: none;
+  }
+  
+  .star {
+    margin-right: 2px;
+  }
+  
+  /* Right content with distance & map */
+  .ct_card_right_cnt {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+  
+  .ct_purple_text {
+    color: var(--purple);
+  }
+  
+  
+  .ct_banner_videos {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px auto;
+    max-width: 1200px;
+  }
+  
+  .title-label {
+    position: absolute;
+    z-index: 9;
+    color: blue;
+    margin-top: 5px;
+    margin-left: 5px;
+  }
+  
+  
+  .chip-style {
+    display: inline-flex;
+    align-items: center;
+    background-color: #EDE4FF;
+    /* Light purple background */
+    color: #000000;
+    /* Text color */
+    border-radius: 8px;
+    /* Rounded corners */
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    /* Semi-bold font */
+    margin: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow */
+  }
+  
+  .chip-text {
+    margin: 0;
+    font-size: 14px;
+  }
+  
+  .chip-close-icon {
+    margin-left: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #666;
+    /* Grey color for the close icon */
+  }
+  
+  .chip-close-icon:hover {
+    color: #000;
+  }
+  
+  
+  
+  /* Placeholder for category images */
+  .load-wraper_category {
+    position: absolute;
+    height: 82px;
+    /* Adjust based on your category image size */
+    width: 82px;
+    gap: 6px;
+    /* Adjust based on your category image size */
+    background-color: rgb(211, 211, 211);
+    z-index: 44;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  .load-wraper_shop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 85px;
+    width: 85px;
+    background-color: rgb(211, 211, 211);
+    z-index: 44;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  /* Activity animation remains the same */
+  .activity {
+    position: absolute;
+    left: -45%;
+    height: 100%;
+    width: 45%;
+    background-image: linear-gradient(to left, rgba(251, 251, 251, 0.05), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.6), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.05));
+    animation: loading 1s infinite;
+    z-index: 45;
+  }
+  
+  .placeholder-text {
+    display: inline-block;
+    width: 60%;
+    /* Adjust width as needed */
+    height: 12px;
+    /* Approximate height of the text */
+    background-color: rgb(211, 211, 211);
+    border-radius: 4px;
+    animation: loading 1s infinite;
+  
+  }
+  
+  @keyframes loading {
+    0% {
+      left: -45%;
+    }
+  
+    100% {
+      left: 100%;
+    }
+  }
+  
+  /* Smooth image fade-in */
+  .image {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+  
+  .image.loaded {
+    opacity: 1;
+  }

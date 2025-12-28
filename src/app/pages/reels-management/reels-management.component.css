@@ -1,0 +1,170 @@
+.video-player-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  /* Full viewport height */
+  background-color: black;
+  /* Black background */
+  color: white;
+  /* White text color */
+  position: relative;
+  /* Ensure correct stacking context for back button */
+}
+
+.header {
+  height: 5%;
+  /* Header height */
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  background-color: black;
+  /* Background matches the container */
+}
+
+.back-button {
+  font-size: 1.2rem;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  position: absolute;
+  left: 1rem;
+  /* Position back button to the left */
+  top: 1rem;
+  /* Space from top */
+  z-index: 10;
+  /* Ensure it is above other content */
+}
+
+.video-swiper {
+  flex: 1;
+  /* Take remaining space between header and footer */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0px;
+  /* Needed for positioning loader */
+}
+
+.video-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 94%;
+  /* padding: 0 1rem; */
+  position: relative;
+
+}
+
+
+
+.shop-details {
+  height: 20%;
+  /* Shop details take 20% of space */
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 1rem;
+  background-color: black;
+}
+
+.loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  /* Ensure loader is above video */
+}
+
+.loading-spinner {
+  position: absolute;
+  /* Overlay the loader */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  /* Ensure loader is above the video */
+  color: white;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Mobile-specific adjustments */
+  .video-element {
+    width: 100%;
+    /* Full width on smaller screens */
+    max-height: 85%;
+    /* Slightly reduce height for smaller screens */
+  }
+
+  .shop-details {
+    font-size: 0.9rem;
+    /* Adjust text size for smaller screens */
+  }
+
+  .loader .spinner {
+    width: 30px;
+    height: 30px;
+  }
+
+  .back-button {
+    left: 0.8rem;
+    /* Adjust back button position for mobile */
+  }
+
+
+}
+
+
+.loader {
+  top: 43%;
+  left: 43%;
+  width: 80px;
+  height: 80px;
+  border: 5px solid #FFF;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  }
+
+  @keyframes rotation {
+  0% {
+      transform: rotate(0deg);
+  }
+  100% {
+      transform: rotate(360deg);
+  }
+  } 
+
+
+  .reelsHeading{
+    position: absolute;
+    width: 100%;
+    top: 75%;
+    left: 2%;
+  }
+
+  .video-element::-webkit-media-controls-panel {
+    position: absolute;
+    top: -20%;
+    bottom: -20px; /* Move controls below */
+    left: 0;
+    width: 100%;
+  }

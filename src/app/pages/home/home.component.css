@@ -1,0 +1,323 @@
+
+
+.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.swiper-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.swiper-slide img {
+  border-radius: 8px;
+  max-width: 90%;
+}
+
+.image-container {
+  position: relative;
+}
+
+.ct_add_sticky {
+  background-color: #fff;
+  position: sticky;
+  top: 0px;
+  border-radius: 10px;
+}
+
+.ct_text_over_dot {
+  white-space: pre-wrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  height: 32px;
+  z-index: 9;
+  width: 83px;
+  display: block;
+  box-sizing: border-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.ct_banner_videos {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0px auto;
+  width: 400px;
+}
+
+.video-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: auto;
+}
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px; /* Adjust as needed */
+  margin: auto;
+}
+
+.thumbnail-wrapper {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.video-thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(70%); /* Make the image dull by default */
+  transition: filter 0.3s ease-in-out; /* Smooth transition */
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2); /* Semi-transparent black overlay */
+  opacity: 1; /* Overlay is visible by default */
+  transition: opacity 0.3s ease-in-out; /* Smooth transition */
+  border-radius: 10px;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 2;
+}
+
+
+
+.play-button img {
+  width: 30px;  /* Adjust size as needed */
+  height: 30px; /* Adjust size as needed */
+  transform: scale(0.8); /* Scales the image down */
+}
+
+.thumbnail-wrapper:hover .video-thumbnail {
+  filter: brightness(100%); /* Restore normal brightness on hover */
+}
+
+.thumbnail-wrapper:hover .overlay {
+  opacity: 0; /* Hide the overlay on hover */
+}
+
+.video-thumbnail {
+  cursor: pointer;
+  display: block;
+}
+
+
+.image.loaded {
+  opacity: 1;
+}
+
+/* Placeholder for Text Elements */
+.placeholder-text {
+  display: inline-block;
+  background-color: rgb(211, 211, 211);
+  border-radius: 4px;
+  animation: loading 1s infinite;
+}
+
+.placeholder-text {
+  width: 60%;
+  /* Adjust based on text size */
+  height: 16px;
+  /* Approximate text height */
+}
+
+.activity {
+  position: absolute;
+  left: -45%;
+  height: 100%;
+  width: 45%;
+  background-image: linear-gradient(to left, rgba(251, 251, 251, 0.05), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.6), rgba(251, 251, 251, 0.3), rgba(251, 251, 251, 0.05));
+  animation: loading 1s infinite;
+  z-index: 45;
+}
+
+/* Placeholder for Slider Category Image */
+.load-wraper_category {
+  position: absolute;
+  height: 82px;
+  width: 82px;
+  background-color: rgb(211, 211, 211);
+  z-index: 44;
+  overflow: hidden;
+  border-radius: 10px;
+  /* Match the category box style */
+}
+
+
+
+.image.loaded {
+  opacity: 1;
+}
+
+.swiper-placeholder {
+  display: flex;
+  gap: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.placeholder-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 85px;
+  /* Same as category box */
+}
+
+.placeholder-image {
+  width: 82px;
+  /* Same size as actual images */
+  height: 82px;
+  background-color: rgb(211, 211, 211);
+  border-radius: 10px;
+  /* Match the category box style */
+  animation: loading 1s infinite;
+}
+
+/* Placeholder for Text */
+.placeholder-text {
+  display: inline-block;
+  background-color: rgb(211, 211, 211);
+  border-radius: 4px;
+  animation: loading 1s infinite;
+  width: 60%;
+  height: 16px;
+  /* Approximate height of the text */
+  margin: auto;
+}
+
+@keyframes loading {
+  0% {
+    left: -45%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+;
+
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.swiperVideos {
+  width: 103px !important;
+  height: 183px !important;
+}
+
+
+.video-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+}
+
+.video-thumbnail {
+  opacity: 0;
+  /* Start hidden */
+  transition: opacity 0.3s ease-in-out;
+  /* Smooth fade-in transition */
+  position: relative;
+  z-index: 2;
+  /* Thumbnail appears above placeholder when loaded */
+}
+
+.video-thumbnail.fade-in {
+  opacity: 1;
+  /* Make thumbnail visible when loaded */
+}
+
+
+.ct_thumbanil_video_w {
+  width: 103px !important;
+  height: 183px !important;
+  object-fit: cover;
+  border-radius: 10px !important;
+
+}
+
+.ct_grid_3_1_2_4 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+
+
+
+.placeholder-text {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  line-height: 30px; /* Match container height */
+  transform: translateY(100%); /* Start off-screen at bottom */
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.placeholder-text.active {
+  transform: translateY(0); /* Move to center */
+  opacity: 1;
+}
+
+.placeholder-text:not(.active) {
+  transform: translateY(-100%); /* Move off-screen at top */
+  opacity: 0;
+}
+
+.ct_category_box {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ECDDFF;
+}
+
+
+
+.categories-container {
+  display: flex;
+  flex-wrap: wrap; /* Ensures items wrap to the next row */
+ 
+  gap: 8px; /* Space between items */
+
+}
+
+.category-card {
+  flex: 1 1 calc(25% - 20px); /* 4 items per row, adjusts for the gap */
+  max-width: calc(29% - 20px); /* Prevents growing too wide */
+  text-align: center;
+
+
+}
+
